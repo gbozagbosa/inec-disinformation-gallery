@@ -1,0 +1,465 @@
+{
+ "body": {
+  "id": "INEC",
+  "name": "Independent National Electoral Commission",
+  "short": "INEC",
+  "programme": "inec-disinformation"
+ },
+ "updated": "2026-12-06",
+ "approval": {
+  "status": "draft",
+  "by": null,
+  "date": null,
+  "letter": null
+ },
+ "band": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC",
+ "actionChannels": [
+  {
+   "t": "inecnigeria.org",
+   "u": "https://inecnigeria.org"
+  },
+  {
+   "t": "@inecnigeria",
+   "u": "https://x.com/inecnigeria"
+  },
+  {
+   "t": "inecnews.com",
+   "u": "https://inecnews.com"
+  }
+ ],
+ "langs": [
+  [
+   "en",
+   "English"
+  ],
+  [
+   "pcm",
+   "Pidgin"
+  ],
+  [
+   "ha",
+   "Hausa"
+  ],
+  [
+   "ig",
+   "Igbo"
+  ],
+  [
+   "yo",
+   "Yoruba"
+  ]
+ ],
+ "looks": [
+  [
+   "ill-mythfact",
+   "Myth and fact"
+  ],
+  [
+   "ill-hero",
+   "Hero"
+  ],
+  [
+   "ill-steps",
+   "Steps"
+  ],
+  [
+   "ill-rows",
+   "Rows"
+  ],
+  [
+   "ill-rightway",
+   "Right way"
+  ],
+  [
+   "poster",
+   "Poster"
+  ],
+  [
+   "infographic",
+   "Infographic"
+  ]
+ ],
+ "lookNotes": {
+  "ill-steps": {
+   "9x16": "At Status 9:16 the three columns are too narrow, so Steps shows as Rows."
+  }
+ },
+ "items": [
+  {
+   "id": "C-INEC-ADHOC-PRES-ONLY",
+   "topic": "Jobs",
+   "status": "draft",
+   "added": "2026-12-06",
+   "checked": "2026-12-06",
+   "reviewBy": "2027-01-06",
+   "pinned": false,
+   "source": {
+    "url": "https://wp1.inecnigeria.org/?p=23721",
+    "title": "INEC newsletter, 'INEC warns against fake recruitment advert, opens official portal for ad-hoc staff', 17 Sep 2025",
+    "checked": "2026-12-06",
+    "recordSha256": "bc8ac1247f0723b888b30de82ba71c369f67a0dbfba81ffabe2f4ee60c444584",
+    "note": ""
+   },
+   "slides": 6,
+   "langs": {
+    "en": {
+     "headline": "Got an INEC job link? Check it first.",
+     "myth": "An INEC job link sent on WhatsApp is real.",
+     "fact": "INEC takes ad-hoc staff applications only on pres.inecnigeria.org.",
+     "steps": [
+      "Apply only on pres.inecnigeria.org",
+      "Check the address ends with inecnigeria.org",
+      "Never give your BVN, password or OTP to other sites"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nGot an INEC job link? Check it first.\n\nINEC takes ad-hoc staff applications only on pres.inecnigeria.org. Job links sent on WhatsApp or other sites are not from INEC.\n\nNever give your BVN, password or OTP to a site that is not INEC's.\n\nA public message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Got an INEC job link? Check it first.*\n\n1. Apply only on pres.inecnigeria.org\n2. Check the address ends with inecnigeria.org\n3. Never give your BVN, password or OTP to other sites\n\nSource: INEC statements, checked 6 Dec 2026.\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC jobs: apply only on pres.inecnigeria.org. Other links are fake. Never give your BVN, password or OTP to them.",
+     "machineDraft": false
+    },
+    "pcm": {
+     "headline": "INEC job link enter your phone? Check am first.",
+     "myth": "INEC job link wey dem send for WhatsApp na real one.",
+     "fact": "INEC dey collect ad-hoc staff application only for pres.inecnigeria.org.",
+     "steps": [
+      "Apply only for pres.inecnigeria.org",
+      "Check say the address end with inecnigeria.org",
+      "No ever give your BVN, password or OTP to other site"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nINEC job link enter your phone? Check am first.\n\nINEC dey collect ad-hoc staff application only for pres.inecnigeria.org. Job link wey dem send for WhatsApp or other site no come from INEC.\n\nNo ever give your BVN, password or OTP to any site wey no be INEC own.\n\nPublic message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*INEC job link enter your phone? Check am first.*\n\n1. Apply only for pres.inecnigeria.org\n2. Check say the address end with inecnigeria.org\n3. No ever give your BVN, password or OTP to other site\n\nSource: INEC statement, we check am 6 Dec 2026.\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC work: apply only for pres.inecnigeria.org. Other link na fake. No give dem your BVN, password or OTP.",
+     "machineDraft": true
+    },
+    "ha": {
+     "headline": "An turo maka hanyar aikin INEC? Ka fara bincika.",
+     "myth": "Hanyar aikin INEC da aka turo a WhatsApp gaskiya ce.",
+     "fact": "INEC tana karɓar takardun neman aikin wucin-gadi ne kawai a pres.inecnigeria.org.",
+     "steps": [
+      "Ka nema ne kawai a pres.inecnigeria.org",
+      "Ka duba cewa adireshin ya ƙare da inecnigeria.org",
+      "Kada ka ba wani shafi BVN, kalmar sirri ko OTP ɗinka"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nAn turo maka hanyar aikin INEC? Ka fara bincika.\n\n✕ Hanyar aikin INEC da aka turo a WhatsApp gaskiya ce.\n✓ INEC tana karɓar takardun neman aikin wucin-gadi ne kawai a pres.inecnigeria.org.\n\n1. Ka nema ne kawai a pres.inecnigeria.org\n2. Ka duba cewa adireshin ya ƙare da inecnigeria.org\n3. Kada ka ba wani shafi BVN, kalmar sirri ko OTP ɗinka\n\nSaƙon jama’a game da INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*An turo maka hanyar aikin INEC? Ka fara bincika.*\n\n1. Ka nema ne kawai a pres.inecnigeria.org\n2. Ka duba cewa adireshin ya ƙare da inecnigeria.org\n3. Kada ka ba wani shafi BVN, kalmar sirri ko OTP ɗinka\n\nTushe: sanarwar INEC, an duba 6 Dec 2026.\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Aikin INEC: ka nema kawai a pres.inecnigeria.org. Sauran hanyoyi na bogi ne. Kada ka ba su BVN, kalmar sirri ko OTP.",
+     "machineDraft": true
+    },
+    "yo": {
+     "headline": "Ṣé wọ́n fi ìjápọ̀ iṣẹ́ INEC ránṣẹ́ sí ọ? Kọ́kọ́ ṣàyẹ̀wò rẹ̀.",
+     "myth": "Ìjápọ̀ iṣẹ́ INEC tí wọ́n fi ránṣẹ́ lórí WhatsApp jẹ́ òótọ́.",
+     "fact": "Orí pres.inecnigeria.org nìkan ni INEC ti ń gba ìwé ìbéèrè fún òṣìṣẹ́ ìgbà díẹ̀.",
+     "steps": [
+      "Béèrè lórí pres.inecnigeria.org nìkan",
+      "Rí i pé àdírẹ́sì náà parí sí inecnigeria.org",
+      "Má fún ojú-òpó mìíràn ní BVN, ọ̀rọ̀ aṣínà tàbí OTP rẹ"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢé wọ́n fi ìjápọ̀ iṣẹ́ INEC ránṣẹ́ sí ọ? Kọ́kọ́ ṣàyẹ̀wò rẹ̀.\n\n✕ Ìjápọ̀ iṣẹ́ INEC tí wọ́n fi ránṣẹ́ lórí WhatsApp jẹ́ òótọ́.\n✓ Orí pres.inecnigeria.org nìkan ni INEC ti ń gba ìwé ìbéèrè fún òṣìṣẹ́ ìgbà díẹ̀.\n\n1. Béèrè lórí pres.inecnigeria.org nìkan\n2. Rí i pé àdírẹ́sì náà parí sí inecnigeria.org\n3. Má fún ojú-òpó mìíràn ní BVN, ọ̀rọ̀ aṣínà tàbí OTP rẹ\n\nÌkéde fún gbogbo ènìyàn nípa INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ṣé wọ́n fi ìjápọ̀ iṣẹ́ INEC ránṣẹ́ sí ọ? Kọ́kọ́ ṣàyẹ̀wò rẹ̀.*\n\n1. Béèrè lórí pres.inecnigeria.org nìkan\n2. Rí i pé àdírẹ́sì náà parí sí inecnigeria.org\n3. Má fún ojú-òpó mìíràn ní BVN, ọ̀rọ̀ aṣínà tàbí OTP rẹ\n\nOrísun: ìkéde INEC, a ṣàyẹ̀wò rẹ̀ ní 6 Dec 2026.\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Iṣẹ́ INEC: béèrè lórí pres.inecnigeria.org nìkan. Àwọn ìjápọ̀ mìíràn jẹ́ ayédèrú. Má fún wọn ní BVN, ọ̀rọ̀ aṣínà tàbí OTP rẹ.",
+     "machineDraft": true
+    },
+    "ig": {
+     "headline": "Ha zitere gị njikọ ọrụ INEC? Buru ụzọ lelee ya.",
+     "myth": "Njikọ ọrụ INEC e zitere na WhatsApp bụ eziokwu.",
+     "fact": "INEC na-anabata akwụkwọ ịrịọ ọrụ nwa oge naanị na pres.inecnigeria.org.",
+     "steps": [
+      "Rịọ naanị na pres.inecnigeria.org",
+      "Lelee na adreesị ahụ kwụsịrị na inecnigeria.org",
+      "Enyela saịtị ọzọ BVN, okwuntughe ma ọ bụ OTP gị"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nHa zitere gị njikọ ọrụ INEC? Buru ụzọ lelee ya.\n\n✕ Njikọ ọrụ INEC e zitere na WhatsApp bụ eziokwu.\n✓ INEC na-anabata akwụkwọ ịrịọ ọrụ nwa oge naanị na pres.inecnigeria.org.\n\n1. Rịọ naanị na pres.inecnigeria.org\n2. Lelee na adreesị ahụ kwụsịrị na inecnigeria.org\n3. Enyela saịtị ọzọ BVN, okwuntughe ma ọ bụ OTP gị\n\nOzi ọha gbasara INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ha zitere gị njikọ ọrụ INEC? Buru ụzọ lelee ya.*\n\n1. Rịọ naanị na pres.inecnigeria.org\n2. Lelee na adreesị ahụ kwụsịrị na inecnigeria.org\n3. Enyela saịtị ọzọ BVN, okwuntughe ma ọ bụ OTP gị\n\nIsi mmalite: nkwupụta INEC, e lere ya na 6 Dec 2026.\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Ọrụ INEC: rịọ naanị na pres.inecnigeria.org. Njikọ ndị ọzọ bụ adịgboroja. Enyela ha BVN, okwuntughe ma ọ bụ OTP gị.",
+     "machineDraft": true
+    }
+   }
+  },
+  {
+   "id": "C-INEC-CHAIR-NO-X",
+   "topic": "Fake accounts",
+   "status": "draft",
+   "added": "2026-12-06",
+   "checked": "2026-12-06",
+   "reviewBy": "2027-01-06",
+   "pinned": false,
+   "source": {
+    "url": "https://wp1.inecnigeria.org/?p=26699",
+    "title": "INEC press statement, 'INEC Chairman has no account on X, disregard partisan fabrication', 10 Apr 2026",
+    "checked": "2026-12-06",
+    "recordSha256": "bc8ac1247f0723b888b30de82ba71c369f67a0dbfba81ffabe2f4ee60c444584",
+    "note": ""
+   },
+   "slides": 6,
+   "langs": {
+    "en": {
+     "headline": "The INEC Chairman is not on X.",
+     "myth": "This X account belongs to the INEC Chairman.",
+     "fact": "The INEC Chairman does not own or operate any personal account on X.",
+     "steps": [
+      "Ignore any X account in the Chairman's name",
+      "Follow only INEC's own handle, @inecnigeria",
+      "Never send money or details to such accounts"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nThe INEC Chairman is not on X.\n\nINEC says the Chairman does not own or operate any personal account on X. Accounts in his name are fake, and some are used to cheat people.\n\nFor INEC news, follow only @inecnigeria or check inecnigeria.org.\n\nA public message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*The INEC Chairman is not on X.*\n\n1. Ignore any X account in the Chairman's name\n2. Follow only INEC's own handle, @inecnigeria\n3. Never send money or details to such accounts\n\nSource: INEC press statement, 10 Apr 2026, checked 6 Dec 2026.\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC: the INEC Chairman has no personal X account. Accounts in his name are fake. Follow only @inecnigeria.",
+     "machineDraft": false
+    },
+    "pcm": {
+     "headline": "INEC Chairman no dey for X.",
+     "myth": "Dis X account na INEC Chairman own.",
+     "fact": "INEC Chairman no get or run any personal account for X.",
+     "steps": [
+      "Ignore any X account wey carry Chairman name",
+      "Follow only INEC own handle, @inecnigeria",
+      "No ever send money or your details give such account"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nINEC Chairman no dey for X.\n\nINEC talk say the Chairman no get or run any personal account for X. Account wey carry im name na fake, and some dey use am cheat people.\n\nFor INEC news, follow only @inecnigeria or check inecnigeria.org.\n\nPublic message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*INEC Chairman no dey for X.*\n\n1. Ignore any X account wey carry Chairman name\n2. Follow only INEC own handle, @inecnigeria\n3. No ever send money or your details give such account\n\nSource: INEC statement, we check am 6 Dec 2026.\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC: INEC Chairman no get personal X account. Account wey carry im name na fake. Follow only @inecnigeria.",
+     "machineDraft": true
+    },
+    "ha": {
+     "headline": "Shugaban INEC ba ya kan X.",
+     "myth": "Wannan shafin X na Shugaban INEC ne.",
+     "fact": "Shugaban INEC ba shi da wani shafin X na kansa, kuma ba ya gudanar da shi.",
+     "steps": [
+      "Ka yi watsi da duk shafin X mai sunan Shugaban",
+      "Ka bi shafin INEC kaɗai, @inecnigeria",
+      "Kada ka tura kuɗi ko bayananka ga irin waɗannan shafuka"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nShugaban INEC ba ya kan X.\n\n✕ Wannan shafin X na Shugaban INEC ne.\n✓ Shugaban INEC ba shi da wani shafin X na kansa, kuma ba ya gudanar da shi.\n\n1. Ka yi watsi da duk shafin X mai sunan Shugaban\n2. Ka bi shafin INEC kaɗai, @inecnigeria\n3. Kada ka tura kuɗi ko bayananka ga irin waɗannan shafuka\n\nSaƙon jama’a game da INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Shugaban INEC ba ya kan X.*\n\n1. Ka yi watsi da duk shafin X mai sunan Shugaban\n2. Ka bi shafin INEC kaɗai, @inecnigeria\n3. Kada ka tura kuɗi ko bayananka ga irin waɗannan shafuka\n\nTushe: sanarwar INEC, an duba 6 Dec 2026.\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC: Shugaban INEC ba shi da shafin X na kansa. Shafuka masu sunansa na bogi ne. Ka bi @inecnigeria kaɗai.",
+     "machineDraft": true
+    },
+    "yo": {
+     "headline": "Alága INEC kò sí lórí X.",
+     "myth": "Àkọọ́lẹ̀ X yìí jẹ́ ti Alága INEC.",
+     "fact": "Alága INEC kò ní, bẹ́ẹ̀ ni kò ṣiṣẹ́ àkọọ́lẹ̀ X kankan ti ara rẹ̀.",
+     "steps": [
+      "Fojú fo àkọọ́lẹ̀ X èyíkéyìí tó ń lo orúkọ Alága",
+      "Tẹ̀lé àkọọ́lẹ̀ INEC nìkan, @inecnigeria",
+      "Má fi owó tàbí àlàyé rẹ ránṣẹ́ sí irú àkọọ́lẹ̀ bẹ́ẹ̀"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nAlága INEC kò sí lórí X.\n\n✕ Àkọọ́lẹ̀ X yìí jẹ́ ti Alága INEC.\n✓ Alága INEC kò ní, bẹ́ẹ̀ ni kò ṣiṣẹ́ àkọọ́lẹ̀ X kankan ti ara rẹ̀.\n\n1. Fojú fo àkọọ́lẹ̀ X èyíkéyìí tó ń lo orúkọ Alága\n2. Tẹ̀lé àkọọ́lẹ̀ INEC nìkan, @inecnigeria\n3. Má fi owó tàbí àlàyé rẹ ránṣẹ́ sí irú àkọọ́lẹ̀ bẹ́ẹ̀\n\nÌkéde fún gbogbo ènìyàn nípa INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Alága INEC kò sí lórí X.*\n\n1. Fojú fo àkọọ́lẹ̀ X èyíkéyìí tó ń lo orúkọ Alága\n2. Tẹ̀lé àkọọ́lẹ̀ INEC nìkan, @inecnigeria\n3. Má fi owó tàbí àlàyé rẹ ránṣẹ́ sí irú àkọọ́lẹ̀ bẹ́ẹ̀\n\nOrísun: ìkéde INEC, a ṣàyẹ̀wò rẹ̀ ní 6 Dec 2026.\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC: Alága INEC kò ní àkọọ́lẹ̀ X ti ara rẹ̀. Àwọn àkọọ́lẹ̀ tó ń lo orúkọ rẹ̀ jẹ́ ayédèrú. Tẹ̀lé @inecnigeria nìkan.",
+     "machineDraft": true
+    },
+    "ig": {
+     "headline": "Onye isi INEC anọghị na X.",
+     "myth": "Akaụntụ X a bụ nke Onye isi INEC.",
+     "fact": "Onye isi INEC enweghị, ma ọ naghị arụ, akaụntụ X ọ bụla nke onwe ya.",
+     "steps": [
+      "Leghara akaụntụ X ọ bụla na-eji aha Onye isi anya",
+      "Soro naanị akaụntụ INEC, @inecnigeria",
+      "Ezigala akaụntụ dị otú ahụ ego ma ọ bụ nkọwa gị"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nOnye isi INEC anọghị na X.\n\n✕ Akaụntụ X a bụ nke Onye isi INEC.\n✓ Onye isi INEC enweghị, ma ọ naghị arụ, akaụntụ X ọ bụla nke onwe ya.\n\n1. Leghara akaụntụ X ọ bụla na-eji aha Onye isi anya\n2. Soro naanị akaụntụ INEC, @inecnigeria\n3. Ezigala akaụntụ dị otú ahụ ego ma ọ bụ nkọwa gị\n\nOzi ọha gbasara INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Onye isi INEC anọghị na X.*\n\n1. Leghara akaụntụ X ọ bụla na-eji aha Onye isi anya\n2. Soro naanị akaụntụ INEC, @inecnigeria\n3. Ezigala akaụntụ dị otú ahụ ego ma ọ bụ nkọwa gị\n\nIsi mmalite: nkwupụta INEC, e lere ya na 6 Dec 2026.\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. INEC: Onye isi INEC enweghị akaụntụ X nke onwe ya. Akaụntụ na-eji aha ya bụ adịgboroja. Soro naanị @inecnigeria.",
+     "machineDraft": true
+    }
+   }
+  },
+  {
+   "id": "C-INEC-CHECK-TIMETABLE",
+   "topic": "Election dates",
+   "status": "draft",
+   "added": "2026-12-06",
+   "checked": "2026-12-06",
+   "reviewBy": "2027-01-06",
+   "pinned": false,
+   "source": {
+    "url": "https://wp1.inecnigeria.org/?p=24381",
+    "title": "INEC press statement, 'No timetable released yet for 2027 general election', 2 Jan 2026 (signed by the CPS to the INEC Chairman)",
+    "checked": "2026-12-06",
+    "recordSha256": "bc8ac1247f0723b888b30de82ba71c369f67a0dbfba81ffabe2f4ee60c444584",
+    "note": ""
+   },
+   "slides": 6,
+   "langs": {
+    "en": {
+     "headline": "Seen an election timetable? Check it first.",
+     "myth": "An election timetable shared on WhatsApp is from INEC.",
+     "fact": "INEC tells people to rely only on its official platforms for election dates.",
+     "steps": [
+      "Check inecnigeria.org",
+      "Or INEC's own handles, @inecnigeria",
+      "Not there? Do not share it"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nSeen an election timetable? Check it first.\n\nFake INEC timetables keep going round. INEC tells everyone to rely only on its official platforms.\n\nCheck inecnigeria.org or @inecnigeria. If it is not there, do not share it.\n\nA public message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Seen an election timetable? Check it first.*\n\n1. Check inecnigeria.org\n2. Or INEC's own handles, @inecnigeria\n3. Not there? Do not share it\n\nSource: INEC statements, checked 6 Dec 2026.\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Seen an election timetable? Check inecnigeria.org or @inecnigeria first. Not there? Do not share it.",
+     "machineDraft": false
+    },
+    "pcm": {
+     "headline": "You see election timetable? Check am first.",
+     "myth": "Election timetable wey dem share for WhatsApp come from INEC.",
+     "fact": "INEC tell people make dem rely only on im official platform for election date.",
+     "steps": [
+      "Check inecnigeria.org",
+      "Or INEC own handle, @inecnigeria",
+      "E no dey there? No share am"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nYou see election timetable? Check am first.\n\nFake INEC timetable dey go round. INEC tell everybody make dem rely only on im official platform.\n\nCheck inecnigeria.org or @inecnigeria. If e no dey there, no share am.\n\nPublic message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*You see election timetable? Check am first.*\n\n1. Check inecnigeria.org\n2. Or INEC own handle, @inecnigeria\n3. E no dey there? No share am\n\nSource: INEC statement, we check am 6 Dec 2026.\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. You see election timetable? Check inecnigeria.org or @inecnigeria first. E no dey there? No share am.",
+     "machineDraft": true
+    },
+    "ha": {
+     "headline": "Ka ga jadawalin zaɓe? Ka fara bincika.",
+     "myth": "Jadawalin zaɓe da aka tura a WhatsApp daga INEC yake.",
+     "fact": "INEC ta ce mutane su dogara ga shafukanta na hukuma kaɗai don ranakun zaɓe.",
+     "steps": [
+      "Ka duba inecnigeria.org",
+      "Ko shafukan INEC, @inecnigeria",
+      "Babu a can? Kada ka tura shi"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nKa ga jadawalin zaɓe? Ka fara bincika.\n\n✕ Jadawalin zaɓe da aka tura a WhatsApp daga INEC yake.\n✓ INEC ta ce mutane su dogara ga shafukanta na hukuma kaɗai don ranakun zaɓe.\n\n1. Ka duba inecnigeria.org\n2. Ko shafukan INEC, @inecnigeria\n3. Babu a can? Kada ka tura shi\n\nSaƙon jama’a game da INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ka ga jadawalin zaɓe? Ka fara bincika.*\n\n1. Ka duba inecnigeria.org\n2. Ko shafukan INEC, @inecnigeria\n3. Babu a can? Kada ka tura shi\n\nTushe: sanarwar INEC, an duba 6 Dec 2026.\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Ka ga jadawalin zaɓe? Ka fara duba inecnigeria.org ko @inecnigeria. Babu a can? Kada ka tura shi.",
+     "machineDraft": true
+    },
+    "yo": {
+     "headline": "Ṣé o rí ètò àkókò ìdìbò? Kọ́kọ́ ṣàyẹ̀wò rẹ̀.",
+     "myth": "Ètò àkókò ìdìbò tí wọ́n pín lórí WhatsApp wá láti ọ̀dọ̀ INEC.",
+     "fact": "INEC sọ pé kí àwọn ènìyàn gbára lé àwọn ojú-òpó àṣẹ rẹ̀ nìkan fún ọjọ́ ìdìbò.",
+     "steps": [
+      "Ṣàyẹ̀wò inecnigeria.org",
+      "Tàbí àwọn àkọọ́lẹ̀ INEC, @inecnigeria",
+      "Kò sí níbẹ̀? Má ṣe pín in"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢé o rí ètò àkókò ìdìbò? Kọ́kọ́ ṣàyẹ̀wò rẹ̀.\n\n✕ Ètò àkókò ìdìbò tí wọ́n pín lórí WhatsApp wá láti ọ̀dọ̀ INEC.\n✓ INEC sọ pé kí àwọn ènìyàn gbára lé àwọn ojú-òpó àṣẹ rẹ̀ nìkan fún ọjọ́ ìdìbò.\n\n1. Ṣàyẹ̀wò inecnigeria.org\n2. Tàbí àwọn àkọọ́lẹ̀ INEC, @inecnigeria\n3. Kò sí níbẹ̀? Má ṣe pín in\n\nÌkéde fún gbogbo ènìyàn nípa INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ṣé o rí ètò àkókò ìdìbò? Kọ́kọ́ ṣàyẹ̀wò rẹ̀.*\n\n1. Ṣàyẹ̀wò inecnigeria.org\n2. Tàbí àwọn àkọọ́lẹ̀ INEC, @inecnigeria\n3. Kò sí níbẹ̀? Má ṣe pín in\n\nOrísun: ìkéde INEC, a ṣàyẹ̀wò rẹ̀ ní 6 Dec 2026.\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Ṣé o rí ètò àkókò ìdìbò? Kọ́kọ́ ṣàyẹ̀wò inecnigeria.org tàbí @inecnigeria. Kò sí níbẹ̀? Má ṣe pín in.",
+     "machineDraft": true
+    },
+    "ig": {
+     "headline": "Ị hụrụ usoro oge ntuli aka? Buru ụzọ lelee ya.",
+     "myth": "Usoro oge ntuli aka e kesara na WhatsApp si n'aka INEC.",
+     "fact": "INEC gwara ndị mmadụ ka ha dabere naanị n'ikpo okwu gọọmentị ya maka ụbọchị ntuli aka.",
+     "steps": [
+      "Lelee inecnigeria.org",
+      "Ma ọ bụ akaụntụ INEC, @inecnigeria",
+      "Ọ nọghị ebe ahụ? Ekesala ya"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nỊ hụrụ usoro oge ntuli aka? Buru ụzọ lelee ya.\n\n✕ Usoro oge ntuli aka e kesara na WhatsApp si n'aka INEC.\n✓ INEC gwara ndị mmadụ ka ha dabere naanị n'ikpo okwu gọọmentị ya maka ụbọchị ntuli aka.\n\n1. Lelee inecnigeria.org\n2. Ma ọ bụ akaụntụ INEC, @inecnigeria\n3. Ọ nọghị ebe ahụ? Ekesala ya\n\nOzi ọha gbasara INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ị hụrụ usoro oge ntuli aka? Buru ụzọ lelee ya.*\n\n1. Lelee inecnigeria.org\n2. Ma ọ bụ akaụntụ INEC, @inecnigeria\n3. Ọ nọghị ebe ahụ? Ekesala ya\n\nIsi mmalite: nkwupụta INEC, e lere ya na 6 Dec 2026.\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Ị hụrụ usoro oge ntuli aka? Buru ụzọ lelee inecnigeria.org ma ọ bụ @inecnigeria. Ọ nọghị ebe ahụ? Ekesala ya.",
+     "machineDraft": true
+    }
+   }
+  },
+  {
+   "id": "C-INEC-RESULTS-OFFICIAL-ONLY",
+   "topic": "Results",
+   "status": "draft",
+   "added": "2026-12-06",
+   "checked": "2026-12-06",
+   "reviewBy": "2027-01-06",
+   "pinned": false,
+   "source": {
+    "url": "https://fmino.gov.ng/?p=60956",
+    "title": "INEC press statement of 29 Nov 2026 (signed by the CPS to the INEC Chairman), as published by the Federal Ministry of Information",
+    "checked": "2026-12-06",
+    "recordSha256": "bc8ac1247f0723b888b30de82ba71c369f67a0dbfba81ffabe2f4ee60c444584",
+    "note": "INEC press statement, reposted by the Federal Ministry of Information. The copy on INEC’s own website was not found."
+   },
+   "slides": 6,
+   "langs": {
+    "en": {
+     "headline": "Election figures online? Check INEC first.",
+     "myth": "A website showing election figures speaks for INEC.",
+     "fact": "INEC publishes only verified information through its official channels, including inecnigeria.org.",
+     "steps": [
+      "Check figures on inecnigeria.org",
+      "Or INEC's own handles, @inecnigeria",
+      "Not there? Do not share them"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nElection figures online? Check INEC first.\n\nINEC says it publishes only verified information through its official channels, including inecnigeria.org. A website INEC does not run does not speak for INEC.\n\nNot on INEC's channels? Do not share it.\n\nA public message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Election figures online? Check INEC first.*\n\n1. Check figures on inecnigeria.org\n2. Or INEC's own handles, @inecnigeria\n3. Not there? Do not share them\n\nSource: INEC press statement, 29 Nov 2026, checked 6 Dec 2026.\nCheck INEC's own channels: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Election figures online? Check inecnigeria.org or @inecnigeria first. Not there? Do not share them.",
+     "machineDraft": false
+    },
+    "pcm": {
+     "headline": "Election figure dey online? Check INEC first.",
+     "myth": "Website wey show election figure dey talk for INEC.",
+     "fact": "INEC dey publish only verified information through im official channel, including inecnigeria.org.",
+     "steps": [
+      "Check the figure for inecnigeria.org",
+      "Or INEC own handle, @inecnigeria",
+      "E no dey there? No share am"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nElection figure dey online? Check INEC first.\n\nINEC talk say e dey publish only verified information through im official channel, including inecnigeria.org. Website wey INEC no dey run no dey talk for INEC.\n\nE no dey INEC channel? No share am.\n\nPublic message about INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Election figure dey online? Check INEC first.*\n\n1. Check the figure for inecnigeria.org\n2. Or INEC own handle, @inecnigeria\n3. E no dey there? No share am\n\nSource: INEC statement, we check am 6 Dec 2026.\nCheck INEC own channel: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Election figure dey online? Check inecnigeria.org or @inecnigeria first. E no dey there? No share am.",
+     "machineDraft": true
+    },
+    "ha": {
+     "headline": "Akwai alƙaluman zaɓe a intanet? Ka fara duba INEC.",
+     "myth": "Shafin intanet da ke nuna alƙaluman zaɓe yana magana a madadin INEC.",
+     "fact": "INEC tana wallafa bayanan da aka tabbatar ne kawai ta tashoshinta na hukuma, ciki har da inecnigeria.org.",
+     "steps": [
+      "Ka duba alƙaluman a inecnigeria.org",
+      "Ko shafukan INEC, @inecnigeria",
+      "Babu a can? Kada ka tura su"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nAkwai alƙaluman zaɓe a intanet? Ka fara duba INEC.\n\n✕ Shafin intanet da ke nuna alƙaluman zaɓe yana magana a madadin INEC.\n✓ INEC tana wallafa bayanan da aka tabbatar ne kawai ta tashoshinta na hukuma, ciki har da inecnigeria.org.\n\n1. Ka duba alƙaluman a inecnigeria.org\n2. Ko shafukan INEC, @inecnigeria\n3. Babu a can? Kada ka tura su\n\nSaƙon jama’a game da INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Akwai alƙaluman zaɓe a intanet? Ka fara duba INEC.*\n\n1. Ka duba alƙaluman a inecnigeria.org\n2. Ko shafukan INEC, @inecnigeria\n3. Babu a can? Kada ka tura su\n\nTushe: sanarwar INEC, an duba 6 Dec 2026.\nKa duba tashoshin INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Akwai alƙaluman zaɓe a intanet? Ka fara duba inecnigeria.org ko @inecnigeria. Babu a can? Kada ka tura su.",
+     "machineDraft": true
+    },
+    "yo": {
+     "headline": "Ṣé o rí nọ́mbà ìdìbò lórí ayélujára? Kọ́kọ́ ṣàyẹ̀wò INEC.",
+     "myth": "Ojú-òpó tó ń fi nọ́mbà ìdìbò hàn ń sọ̀rọ̀ fún INEC.",
+     "fact": "Àwọn ìkànnì àṣẹ rẹ̀ nìkan ni INEC ti ń gbé ìròyìn tí a ti fìdí rẹ̀ múlẹ̀ jáde, títí kan inecnigeria.org.",
+     "steps": [
+      "Ṣàyẹ̀wò nọ́mbà náà lórí inecnigeria.org",
+      "Tàbí àwọn àkọọ́lẹ̀ INEC, @inecnigeria",
+      "Kò sí níbẹ̀? Má ṣe pín in"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢé o rí nọ́mbà ìdìbò lórí ayélujára? Kọ́kọ́ ṣàyẹ̀wò INEC.\n\n✕ Ojú-òpó tó ń fi nọ́mbà ìdìbò hàn ń sọ̀rọ̀ fún INEC.\n✓ Àwọn ìkànnì àṣẹ rẹ̀ nìkan ni INEC ti ń gbé ìròyìn tí a ti fìdí rẹ̀ múlẹ̀ jáde, títí kan inecnigeria.org.\n\n1. Ṣàyẹ̀wò nọ́mbà náà lórí inecnigeria.org\n2. Tàbí àwọn àkọọ́lẹ̀ INEC, @inecnigeria\n3. Kò sí níbẹ̀? Má ṣe pín in\n\nÌkéde fún gbogbo ènìyàn nípa INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ṣé o rí nọ́mbà ìdìbò lórí ayélujára? Kọ́kọ́ ṣàyẹ̀wò INEC.*\n\n1. Ṣàyẹ̀wò nọ́mbà náà lórí inecnigeria.org\n2. Tàbí àwọn àkọọ́lẹ̀ INEC, @inecnigeria\n3. Kò sí níbẹ̀? Má ṣe pín in\n\nOrísun: ìkéde INEC, a ṣàyẹ̀wò rẹ̀ ní 6 Dec 2026.\nṢàyẹ̀wò àwọn ìkànnì INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Ṣé o rí nọ́mbà ìdìbò lórí ayélujára? Kọ́kọ́ ṣàyẹ̀wò inecnigeria.org tàbí @inecnigeria. Kò sí níbẹ̀? Má ṣe pín in.",
+     "machineDraft": true
+    },
+    "ig": {
+     "headline": "Ọnụọgụ ntuli aka dị n'ịntanetị? Buru ụzọ lelee INEC.",
+     "myth": "Weebụsaịtị na-egosi ọnụọgụ ntuli aka na-ekwuru INEC.",
+     "fact": "INEC na-ebipụta naanị ozi a kwadoro site n'owere gọọmentị ya, gụnyere inecnigeria.org.",
+     "steps": [
+      "Lelee ọnụọgụ ahụ na inecnigeria.org",
+      "Ma ọ bụ akaụntụ INEC, @inecnigeria",
+      "Ọ nọghị ebe ahụ? Ekesala ha"
+     ],
+     "caption": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nỌnụọgụ ntuli aka dị n'ịntanetị? Buru ụzọ lelee INEC.\n\n✕ Weebụsaịtị na-egosi ọnụọgụ ntuli aka na-ekwuru INEC.\n✓ INEC na-ebipụta naanị ozi a kwadoro site n'owere gọọmentị ya, gụnyere inecnigeria.org.\n\n1. Lelee ọnụọgụ ahụ na inecnigeria.org\n2. Ma ọ bụ akaụntụ INEC, @inecnigeria\n3. Ọ nọghị ebe ahụ? Ekesala ha\n\nOzi ọha gbasara INEC. Powered by ÓLAIYỌ.\n\n#INEC #StopFakeNews #Olaiyo",
+     "firstComment": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "whatsapp": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC.\n\n*Ọnụọgụ ntuli aka dị n'ịntanetị? Buru ụzọ lelee INEC.*\n\n1. Lelee ọnụọgụ ahụ na inecnigeria.org\n2. Ma ọ bụ akaụntụ INEC, @inecnigeria\n3. Ọ nọghị ebe ahụ? Ekesala ha\n\nIsi mmalite: nkwupụta INEC, e lere ya na 6 Dec 2026.\nLelee owere INEC: inecnigeria.org · @inecnigeria · inecnews.com",
+     "sms": "SAMPLE · DRAFT · NOT YET APPROVED BY INEC. Ọnụọgụ ntuli aka dị n'ịntanetị? Buru ụzọ lelee inecnigeria.org ma ọ bụ @inecnigeria. Ọ nọghị ebe ahụ? Ekesala ha.",
+     "machineDraft": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>SAMPLE · ÓLAIYỌ gallery: INEC disinformation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Built from the ÓLAIYỌ candidate pack page. No days: a gallery that grows, filtered by topic and status.
+   Colour is ÓLAIYỌ navy, not INEC green: the items must look like ÓLAIYỌ, never like an INEC notice. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1218);--ink:light-dark(#101820,#e6edf3);--mute:light-dark(#4f5d69,#a4b3bf);--g:#0f2a3d;--ga:light-dark(#0f2a3d,#7fb3d9);--g2:light-dark(#eaf0f5,#142433);--g3:light-dark(#d2dde7,#24394c);--line:light-dark(#dde4ea,#22323f);--card:light-dark(#ffffff,#101b24);--red:#b42318;--gold:#c8961e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+button,select{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pad{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+[hidden]{display:none!important}
+.sample{background:var(--red);color:#fff;font-weight:700;font-size:14px;padding-top:max(8px,env(safe-area-inset-top,0px));padding-bottom:8px;text-align:center;line-height:1.35}
+.sample a{color:#fff}
+header{background:var(--g);color:#fff;padding-top:10px;padding-bottom:12px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:19px;line-height:1.15;margin:0;font-weight:800}
+h1 small{display:block;font-size:12.5px;font-weight:600;opacity:.9}
+.sub{display:none}
+.menu{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);border-radius:12px;min-width:44px;min-height:44px;padding:0 12px;cursor:pointer;color:#fff;font-weight:700;font-size:14px}
+.menu svg{width:20px;height:20px}.menu .lbl{display:none}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:12px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:40px;border-radius:999px;padding:6px 14px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:#fff;color:var(--g)}
+.chip span{opacity:.75;font-weight:600;margin-left:4px}
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding-top:8px;padding-bottom:8px}
+.picks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.pick{position:relative}
+.pick select{appearance:none;-webkit-appearance:none;width:100%;min-height:44px;border:1px solid var(--g3);background:var(--g2);border-radius:12px;padding:16px 24px 2px 10px;font-size:15px;font-weight:700;cursor:pointer}
+.pick span{position:absolute;left:11px;top:4px;font-size:11.5px;color:var(--mute);font-weight:600;pointer-events:none}
+.pick::after{content:"";position:absolute;right:11px;top:50%;width:7px;height:7px;border-right:2px solid var(--ga);border-bottom:2px solid var(--ga);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.segs{display:none}
+.prog{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute);white-space:nowrap;margin-top:6px}
+.meter{flex:1;height:6px;border-radius:9px;background:var(--g3);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--ga);width:0;transition:width .3s}
+main{padding-top:12px;padding-bottom:40px}
+.title{margin:0 0 10px;font-size:15px;color:var(--mute)}.title b{color:var(--ink)}
+.wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{position:relative;border:2px solid transparent;border-radius:12px;padding:0;background:var(--card);cursor:pointer;overflow:hidden;text-align:left;box-shadow:0 1px 0 var(--line)}
+.tile[aria-current=true]{border-color:var(--ga)}
+.tile img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--g2)}
+.cap{display:flex;align-items:center;gap:8px;padding:7px 9px}
+.cap b{font-weight:700;font-size:14px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{position:absolute;top:8px;left:8px;font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px;background:var(--gold);color:#111}
+.tick{position:absolute;top:8px;right:8px;background:var(--ga);color:var(--bg);font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 9px;display:none}
+.done .tick{display:block}.done img{opacity:.55}
+.review{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:14px;background:var(--g2);color:var(--mute);font-weight:700}
+.empty{grid-column:1/-1;padding:28px 18px;border:1px dashed var(--g3);border-radius:14px;background:var(--g2)}
+.empty h2{margin:0 0 6px;font-size:19px}.empty p{margin:0;color:var(--mute)}
+.scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:29}
+.panel{display:none;position:fixed;inset:0;z-index:30;background:var(--card);overflow:auto;overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom,0px)}
+.panel.on{display:block}
+.ph{position:sticky;top:0;z-index:2;background:var(--card);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.ph b{font-size:15px}
+.icon{border:1px solid var(--line);background:var(--card);border-radius:10px;min-width:44px;min-height:44px;cursor:pointer;font-weight:700;font-size:18px}
+.sizes{display:flex;background:var(--g2);border-radius:12px;padding:3px;gap:2px;margin:10px 12px 0}
+.sizes button,.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:7px 12px;min-height:40px;font-size:14.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.sizes button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--g);color:#fff}
+.shot{background:var(--g2);display:grid;place-items:center;padding:10px;margin-top:10px}
+.shot img,.shot video{max-width:100%;max-height:48vh;border-radius:8px;display:block;box-shadow:0 4px 18px rgba(0,0,0,.18);background:#000}
+.slides{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding-bottom:4px}
+.slides a{flex:0 0 72%;scroll-snap-align:center;position:relative}
+.slides img{width:100%;max-height:none}
+.slides span{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px}
+.pb{padding:12px 14px 16px;display:grid;gap:12px}
+.head{font-size:18px;font-weight:800;line-height:1.25;margin:0}
+.mf{display:grid;gap:6px;margin:0}
+.mf div{border-radius:10px;padding:8px 10px;font-size:14px;background:var(--g2)}
+.mf div b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.mf .m b{color:var(--red)}.mf .f b{color:light-dark(#1f7a3a,#6fd08c)}
+.src{font-size:13px;color:var(--mute);margin:0}.src a{color:var(--ga)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.open{flex:1 1 60%;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;background:var(--g);color:#fff;font-weight:700;text-decoration:none;padding:8px 14px;text-align:center}
+.mark{flex:1 1 30%;min-height:48px;border-radius:12px;border:2px solid var(--ga);background:transparent;color:var(--ga);font-weight:700;padding:8px 14px;cursor:pointer}
+.mark[aria-pressed=true]{background:var(--g2)}
+.words{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wtabs{display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.wtabs button{flex:1 0 auto;border:0;background:transparent;padding:10px;font-size:13.5px;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;min-height:44px}
+.wtabs button[aria-selected=true]{border-bottom-color:var(--ga);color:var(--ga)}
+.wbody{position:relative}
+.wbody pre{margin:0;padding:10px 12px 58px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 "Noto Sans",system-ui,sans-serif;max-height:220px;overflow:auto}
+.copy{position:absolute;right:10px;bottom:10px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;padding:8px 18px;min-height:44px;cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin:0}
+.nav{position:sticky;bottom:0;display:flex;gap:8px;background:var(--card);padding:8px 0 4px}
+.nav button{flex:1;min-height:48px;border:1px solid var(--line);background:var(--card);border-radius:12px;font-weight:700;cursor:pointer}
+.nav button:disabled{opacity:.4}
+.drawer{display:none;position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);z-index:40;background:var(--card);overflow:auto;box-shadow:-8px 0 30px rgba(0,0,0,.25);padding:max(12px,env(safe-area-inset-top,0px)) 18px 24px}
+.drawer.on{display:block}
+.drawer h2{font-size:17px;margin:18px 0 6px}
+.drawer ol,.drawer ul{margin:0;padding-left:20px}.drawer li{margin:5px 0}
+.drawer .dont li::marker{color:var(--red)}
+.drawer p{margin:6px 0;color:var(--mute);font-size:14.5px}
+.drawer a{color:var(--ga)}
+.dh{display:flex;justify-content:space-between;align-items:center}.dh b{font-size:18px}
+.status{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.status label{display:inline-flex;align-items:center;gap:6px;font-size:14px;min-height:36px}
+@media(min-width:700px){
+ .pad{padding-left:max(4vw,20px);padding-right:max(4vw,20px)}
+ h1{font-size:clamp(26px,3.6vw,34px);line-height:1.08}
+ h1 small{display:none}
+ .sub{display:block;margin:4px 0 0;font-size:15px;opacity:.92;max-width:62ch}
+ .hrow{align-items:flex-end}.menu .lbl{display:inline}
+ .picks{display:none}.phoneprog{display:none!important}
+ .segs{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap}
+ .seg{display:flex;background:var(--g2);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}
+ .seg button{flex:0 0 auto}
+ .prog{margin:0 0 0 auto;font-size:14px}.meter{flex:0 0 120px;height:8px}
+ .wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .scrim.on{display:block}
+ .panel{left:auto;width:min(460px,62vw);box-shadow:-8px 0 30px rgba(0,0,0,.25)}
+}
+@media(min-width:1100px){
+ .desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px;align-items:start}
+ .scrim,.scrim.on{display:none}
+ .panel{display:block;position:sticky;top:76px;inset:auto;width:auto;box-shadow:none;border:1px solid var(--line);border-radius:16px;overflow:hidden;z-index:1}
+ .ph{position:static}#pBack{display:none}
+ .shot img,.shot video{max-height:44vh}.slides a{flex-basis:46%}.nav{position:static}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sample pad" id="sample" role="note">SAMPLE. Not yet approved by INEC. Check INEC’s own channels: <a href="https://inecnigeria.org" target="_blank" rel="noopener">inecnigeria.org</a>, @inecnigeria.</div>
+<header class="pad"><div class="wrap">
+ <div class="hrow">
+  <div><h1>Check before you share: election myths<small>Public messages from ÓLAIYỌ</small></h1>
+  <p class="sub">Public messages from ÓLAIYỌ about the Independent National Electoral Commission (INEC). Every fact comes from INEC’s own statements. Pick a message, save the picture, copy the words, post.</p></div>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Menu: how to post and rules"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="lbl">How to post</span></button>
+ </div>
+ <div class="chips" id="topics" role="group" aria-label="Topic"></div>
+</div></header>
+
+<div class="bar pad"><div class="wrap">
+ <div class="picks">
+  <label class="pick"><span>Topic</span><select id="sTopic"></select></label>
+  <label class="pick"><span>Language</span><select id="sLang"></select></label>
+  <label class="pick"><span>Look</span><select id="sLook"></select></label>
+ </div>
+ <div class="segs"><div class="seg" id="langs" role="group" aria-label="Language"></div><div class="seg" id="looks" role="group" aria-label="Look"></div><div class="prog" aria-live="polite"><span class="progT"></span><span class="meter"><i class="progM"></i></span></div></div>
+ <div class="prog phoneprog"><span class="progT"></span><span class="meter"><i class="progM"></i></span></div>
+</div></div>
+
+<main class="pad"><div class="wrap desk">
+ <section aria-label="Messages"><p class="title" id="title"></p><div class="wall" id="wall"></div></section>
+ <div class="scrim" id="scrim"></div>
+ <aside class="panel" id="panel" role="dialog" aria-labelledby="pHead">
+  <div class="ph"><b id="pNum"></b><button class="icon" id="pBack" aria-label="Close">✕</button></div>
+  <div class="sizes" id="fmts" role="group" aria-label="Format"></div>
+  <div class="sizes" id="sizes" role="group" aria-label="Picture size" style="margin-top:6px"></div>
+  <div class="shot" id="shot"></div>
+  <p class="note" id="fmtNote" style="padding:6px 14px 0"></p>
+  <div class="pb">
+   <p class="head" id="pHead"></p>
+   <div class="mf" id="pMf"></div>
+   <p class="src" id="pSrc"></p>
+   <div class="row"><a class="open" id="pOpen" href="#" target="_blank" rel="noopener">Open picture to save</a><button class="mark" id="pMark" aria-pressed="false">Mark posted</button></div>
+   <div class="words"><div class="wtabs" id="wtabs" role="tablist"></div><div class="wbody"><pre id="wText"></pre><button class="copy" id="wCopy">Copy</button></div></div>
+   <p class="note" id="pNote"></p>
+   <div class="nav"><button id="pPrev">← Previous</button><button id="pNext">Next →</button></div>
+  </div>
+ </aside>
+</div></main>
+
+<div class="scrim" id="dscrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-label="How to post">
+ <div class="dh"><b>How to post</b><button class="icon" id="dClose" aria-label="Close">✕</button></div>
+ <ol>
+  <li>Pick a topic, a language and a look.</li>
+  <li>Tap a message. Choose <b>Main 4:5</b> for Facebook, Instagram and X, or <b>Status 9:16</b> for WhatsApp Status and TikTok.</li>
+  <li>Pick <b>Picture</b>, <b>Carousel</b> or <b>Reel</b> (15-second video). Tap the Open button, then save it to your phone.</li>
+  <li>Copy the <b>Caption</b> and paste it under the picture. Post the <b>First comment</b> as the first comment.</li>
+  <li>For WhatsApp groups, send the picture with the <b>WhatsApp</b> words.</li>
+  <li>Tap <b>Mark posted</b>. Your ticks stay on this phone.</li>
+ </ol>
+ <h2>This is a sample</h2>
+ <p>INEC has not approved these messages yet. Every picture has a red SAMPLE band, and every text starts with the same SAMPLE line. Do not cut them off. When INEC approves in writing, the band comes off.</p>
+ <h2>Rules</h2>
+ <ul class="dont">
+  <li>Do not change the words on the picture.</li>
+  <li>Do not cut off the SAMPLE band, the source line or the AI line.</li>
+  <li>Do not add facts, numbers, names or opinions.</li>
+  <li>Do not use these messages for any party, candidate or campaign.</li>
+ </ul>
+ <h2>Where the truth is</h2>
+ <p>INEC’s own channels are the source of truth. If a message here and INEC’s channels ever disagree, follow INEC.</p>
+ <ul id="chan"></ul>
+ <h2>About this gallery</h2>
+ <p>Made by ÓLAIYỌ. Each message uses only what INEC has published itself, with the link and the date it was checked. No one sponsors these messages. They are not INEC notices and carry no INEC logo.</p>
+ <p>Messages are checked again on their review date. A message that is due for a check shows “Under review” until it is checked again.</p>
+ <p>The pictures are illustrations made with AI. They show no people.</p>
+ <p>Pidgin, Hausa, Yoruba and Igbo words are machine drafts. Ask a native speaker to read them before you post.</p>
+ <p id="upd"></p>
+</aside>
+
+<script>
+{
+const SIZES = [['4x5', 'Main 4:5'], ['9x16', 'Status 9:16']];
+const FMTS = [['pic', 'Picture'], ['car', 'Carousel'], ['reel', 'Reel']];
+const WORDS = [['caption', 'Caption'], ['firstComment', 'First comment'], ['whatsapp', 'WhatsApp'], ['sms', 'SMS']];
+const STATUS = { approved: 'Approved', draft: 'Draft (sample)', retired: 'Retired' };
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let D = null; const st = { t: 'all', l: 'en', k: 'ill-mythfact', i: 0, z: '4x5', w: 'caption', f: 'pic', show: { approved: true, draft: true, retired: false } };
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (_) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} } };
+let posted = store.get('inecPosted', {});
+const lastVisit = store.get('inecLastVisit', null);
+const today = new Date().toISOString().slice(0, 10);
+const wide = () => matchMedia('(min-width:1100px)').matches;
+const due = x => x.reviewBy && x.reviewBy < today;
+const isNew = x => lastVisit && x.added > lastVisit;
+function list() {
+  return D.items.filter(x => st.show[x.status] !== false && (st.t === 'all' || x.topic === st.t))
+    .sort((a, b) => (b.pinned - a.pinned) || String(b.added).localeCompare(String(a.added)) || a.id.localeCompare(b.id));
+}
+function topics() { const m = new Map(); D.items.filter(x => st.show[x.status] !== false).forEach(x => m.set(x.topic, (m.get(x.topic) || 0) + 1)); return [['all', 'All', D.items.filter(x => st.show[x.status] !== false).length]].concat([...m].sort().map(([t, n]) => [t, t, n])); }
+function readHash() { const m = /^#(.+?)-(\w+)-([\w-]+?)(?:-(\d+))?$/.exec(decodeURIComponent(location.hash)); if (!m) return; st.t = m[1]; if (D.langs.some(x => x[0] === m[2])) st.l = m[2]; if (D.looks.some(x => x[0] === m[3])) st.k = m[3]; if (m[4]) st.i = +m[4] - 1; }
+function hash() { history.replaceState(null, '', '#' + encodeURIComponent(`${st.t}-${st.l}-${st.k}-${st.i + 1}`)); }
+function seg(el, l, cur, set) { el.innerHTML = l.map(([v, t]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === cur}">${esc(t)}</button>`).join(''); el.onclick = e => { const b = e.target.closest('button'); if (b) set(b.dataset.v); }; }
+function opts(el, l, cur) { el.innerHTML = l.map(([v, t]) => `<option value="${esc(v)}" ${v === cur ? 'selected' : ''}>${esc(t)}</option>`).join(''); }
+function drawControls() {
+  const T = topics(); if (!T.some(x => x[0] === st.t)) st.t = 'all';
+  $('#topics').innerHTML = T.map(([v, t, n]) => `<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="${v === st.t}">${esc(t)}<span>${n}</span></button>`).join('')
+    + Object.keys(STATUS).map(k => `<button class="chip" type="button" data-s="${k}" aria-pressed="${!!st.show[k]}" title="Show or hide">${st.show[k] ? '✓ ' : ''}${STATUS[k]}</button>`).join('');
+  opts($('#sTopic'), T.map(([v, t, n]) => [v, `${t} (${n})`]), st.t);
+  opts($('#sLang'), D.langs, st.l); opts($('#sLook'), D.looks, st.k);
+  seg($('#langs'), D.langs, st.l, v => { st.l = v; all(); });
+  seg($('#looks'), D.looks, st.k, v => { st.k = v; all(); });
+}
+function drawProg() { const it = list().filter(x => !due(x)), n = it.filter(x => posted[x.id + ':' + st.l]).length;
+  $$('.progT').forEach(e => e.textContent = it.length ? `${n} of ${it.length} posted in this language` : '');
+  $$('.progM').forEach(e => e.style.width = it.length ? (100 * n / it.length) + '%' : '0'); }
+function drawWall() {
+  const it = list(); const nn = it.filter(isNew).length;
+  $('#title').innerHTML = `<b>${it.length} message${it.length === 1 ? '' : 's'}</b> · newest first${nn ? ` · ${nn} new since your last visit` : ''}`;
+  if (!it.length) { $('#wall').innerHTML = `<div class="empty"><h2>Nothing here yet.</h2><p>Try another topic, or show more statuses.</p></div>`; return; }
+  $('#wall').innerHTML = it.map((x, i) => { const w = x.langs[st.l];
+    if (due(x)) return `<div class="tile"><div class="review">Under review<br>This message is being checked again.</div><span class="cap"><b>${esc(x.topic)}</b></span></div>`;
+    return `<button type="button" class="tile${posted[x.id + ':' + st.l] ? ' done' : ''}" data-i="${i}" aria-current="${i === st.i && wide()}" aria-label="${i + 1}. ${esc(x.topic)}: ${esc(w.headline)}">
+<img loading="lazy" src="f/${x.id}/${st.l}/${st.k}-4x5-t.jpg" alt="">${isNew(x) ? '<span class="badge">New</span>' : ''}${x.pinned ? '<span class="badge" style="left:auto;right:8px">Pinned</span>' : ''}<span class="tick">Posted</span>
+<span class="cap"><b>${esc(x.topic)}</b></span></button>`; }).join('');
+}
+function drawPanel() {
+  const it = list(); const ok = it.length && !due(it[Math.max(0, Math.min(st.i, it.length - 1))]);
+  $('#panel').style.visibility = ok ? '' : 'hidden'; if (!ok) { closePanel(); hash(); return; }
+  st.i = Math.max(0, Math.min(st.i, it.length - 1)); const x = it[st.i], w = x.langs[st.l], base = `f/${x.id}/${st.l}/`;
+  $('#pNum').textContent = `${st.i + 1} of ${it.length} · ${x.topic} · ${STATUS[x.status] || x.status}`;
+  seg($('#fmts'), FMTS, st.f, v => { st.f = v; drawPanel(); });
+  $('#sizes').hidden = st.f !== 'pic'; seg($('#sizes'), SIZES, st.z, v => { st.z = v; drawPanel(); });
+  if (st.f === 'pic') { const src = `${base}${st.k}-${st.z}.jpg`; $('#shot').innerHTML = `<img src="${src}" alt="${esc(w.headline)}">`; $('#pOpen').href = src; $('#pOpen').textContent = 'Open picture to save'; $('#fmtNote').textContent = ((D.lookNotes || {})[st.k] || {})[st.z] || ''; }
+  else if (st.f === 'car') { const n = x.slides; $('#shot').innerHTML = `<div class="slides">${Array.from({ length: n }, (_, k) => { const f = `${base}slide-${String(k + 1).padStart(2, '0')}.jpg`; return `<a href="${f}" target="_blank" rel="noopener"><img loading="lazy" src="${f}" alt="Slide ${k + 1}"><span>${k + 1}/${n}</span></a>`; }).join('')}</div>`;
+    $('#pOpen').href = base + 'carousel.pdf'; $('#pOpen').textContent = 'Open carousel PDF'; $('#fmtNote').textContent = `Swipe the slides. Tap a slide to open and save it. Post all ${n} in order.`; }
+  else { $('#shot').innerHTML = `<video controls playsinline preload="metadata" src="${base}reel.mp4"></video>`; $('#pOpen').href = base + 'reel.mp4'; $('#pOpen').textContent = 'Open video to save'; $('#fmtNote').textContent = '15 seconds. For Reels, TikTok, Shorts and WhatsApp Status. No music yet: add sound in the app if you want.'; }
+  $('#pHead').textContent = w.headline;
+  $('#pMf').innerHTML = `<div class="m"><b>Myth</b>${esc(w.myth)}</div><div class="f"><b>Fact</b>${esc(w.fact)}</div>`;
+  $('#pSrc').innerHTML = `Source: <a href="${esc(x.source.url)}" target="_blank" rel="noopener">${esc(x.source.title)}</a>. Checked ${esc(x.checked)}. Next check by ${esc(x.reviewBy)}.${x.source.note ? ' ' + esc(x.source.note) : ''}`;
+  const k = x.id + ':' + st.l, on = !!posted[k]; $('#pMark').setAttribute('aria-pressed', on); $('#pMark').textContent = on ? '✓ Posted' : 'Mark posted';
+  $('#wtabs').innerHTML = WORDS.map(([kk, t]) => `<button type="button" role="tab" data-k="${kk}" aria-selected="${kk === st.w}">${t}</button>`).join('');
+  $('#wText').textContent = w[st.w]; $('#wCopy').textContent = 'Copy';
+  $('#pNote').textContent = w.machineDraft ? 'Machine draft. Ask a native speaker to read it before you post.' : 'Put the first comment under your post. Use Status 9:16 for WhatsApp Status.';
+  $('#pPrev').disabled = st.i === 0; $('#pNext').disabled = st.i === it.length - 1;
+  hash();
+}
+function all() { drawControls(); drawWall(); drawProg(); drawPanel(); }
+let lastFocus = null;
+function lock(on) { document.body.style.overflow = on ? 'hidden' : ''; }
+function openPanel(i) { st.i = i; drawPanel(); drawWall(); if (!wide()) { lastFocus = document.activeElement; $('#panel').classList.add('on'); $('#scrim').classList.add('on'); $('#panel').scrollTop = 0; lock(true); $('#pBack').focus(); } }
+function closePanel() { if (!$('#panel').classList.contains('on')) return; $('#panel').classList.remove('on'); $('#scrim').classList.remove('on'); lock(false); const t = document.querySelector(`.tile[data-i="${st.i}"]`); (t || lastFocus || document.body).focus?.(); }
+function openMenu(on) { $('#drawer').classList.toggle('on', on); $('#dscrim').style.display = on ? 'block' : ''; $('#menuBtn').setAttribute('aria-expanded', on); lock(on); if (on) $('#dClose').focus(); else $('#menuBtn').focus(); }
+$('#topics').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; if (b.dataset.s) st.show[b.dataset.s] = !st.show[b.dataset.s]; else st.t = b.dataset.v; st.i = 0; all(); };
+$('#sTopic').onchange = e => { st.t = e.target.value; st.i = 0; all(); };
+$('#sLang').onchange = e => { st.l = e.target.value; all(); };
+$('#sLook').onchange = e => { st.k = e.target.value; all(); };
+$('#wall').onclick = e => { const b = e.target.closest('button.tile'); if (b) openPanel(+b.dataset.i); };
+$('#wtabs').onclick = e => { const b = e.target.closest('button'); if (b) { st.w = b.dataset.k; drawPanel(); } };
+$('#wCopy').onclick = async () => { const t = $('#wText').textContent;
+  try { await navigator.clipboard.writeText(t); } catch (_) { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (_) {} a.remove(); }
+  $('#wCopy').textContent = 'Copied'; setTimeout(() => $('#wCopy').textContent = 'Copy', 1500); };
+$('#pMark').onclick = () => { const x = list()[st.i], k = x.id + ':' + st.l; if (posted[k]) delete posted[k]; else posted[k] = 1; store.set('inecPosted', posted); drawPanel(); drawWall(); drawProg(); };
+$('#pPrev').onclick = () => { if (st.i > 0) openPanel(st.i - 1); };
+$('#pNext').onclick = () => { if (st.i < list().length - 1) openPanel(st.i + 1); };
+$('#pBack').onclick = closePanel; $('#scrim').onclick = closePanel;
+$('#menuBtn').onclick = () => openMenu(true); $('#dClose').onclick = () => openMenu(false); $('#dscrim').onclick = () => openMenu(false);
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if ($('#drawer').classList.contains('on')) openMenu(false); else closePanel(); });
+addEventListener('resize', () => { if (wide()) closePanel(); });
+fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { D = j;
+  $('#sample').hidden = !D.items.some(x => x.status === 'draft');
+  $('#chan').innerHTML = D.actionChannels.map(c => `<li><a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.t)}</a></li>`).join('');
+  $('#upd').textContent = `Last updated ${D.updated}.`;
+  readHash(); all(); store.set('inecLastVisit', today); })
+  .catch(() => { $('#wall').innerHTML = '<div class="empty"><h2>The gallery could not load.</h2><p>Refresh the page.</p></div>'; });
+}
+</script>
+</body>
+</html>
